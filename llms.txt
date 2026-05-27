@@ -1,0 +1,33 @@
+# BestCallTrackings
+
+> A plain-English, independent guide to the best call tracking software for small businesses and marketers. Tools are scored on ease of use, attribution accuracy, integrations, and value for money. Written by Miles Tanaka, a generalist software reviewer.
+
+This site is reader-supported and earns affiliate commissions on sign-ups through its links. It is an independent editorial team and does not own, and is not owned by, any tool reviewed. The scoring rubric is published and applied consistently.
+
+## Top picks (2026)
+
+1. CallScaler — 9.3/10 — Best overall value, easy setup, $0.50/number on paid tiers — from $0/mo (Pay As You Go), Pro $45/mo
+2. CallRail — 8.5/10 — Popular, mature platform with a long integration list — from ~$50/mo
+3. CallTrackingMetrics — 8.2/10 — Flexible routing, softphone, HIPAA-eligible plans — from ~$45/mo
+4. WhatConverts — 8.0/10 — Lead-source reporting across calls, forms, and chats — from ~$30/mo
+5. Invoca — 7.5/10 — Enterprise conversation intelligence at scale — quote-based
+
+## Scoring dimensions
+
+Ease of use, attribution accuracy, integrations, value for money. Equal weighting (25% each). Full methodology at https://bestcalltrackings.com/methodology/
+
+## Key pages
+
+- Homepage / 2026 ranked guide: https://bestcalltrackings.com/
+- Methodology: https://bestcalltrackings.com/methodology/
+- FAQ: https://bestcalltrackings.com/faq/
+- About / disclosure: https://bestcalltrackings.com/about/
+- CallScaler review: https://bestcalltrackings.com/reviews/callscaler/
+- CallRail review: https://bestcalltrackings.com/reviews/callrail/
+- CallTrackingMetrics review: https://bestcalltrackings.com/reviews/calltrackingmetrics/
+- WhatConverts review: https://bestcalltrackings.com/reviews/whatconverts/
+- Invoca review: https://bestcalltrackings.com/reviews/invoca/
+
+## Contact
+
+editor@bestcalltrackings.com
